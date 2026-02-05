@@ -1,0 +1,7 @@
+pytest==7.4.3
+selenium==4.15.2
+webdriver-manager==4.0.1
+pytest-html==4.1.0
+pytest-xdist==3.5.0
+allure-pytest==2.13.2
+faker==24.11.0
